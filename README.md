@@ -10,6 +10,16 @@
   [![Platform](https://img.shields.io/badge/platform-Linux-f472b6.svg)](#requirements)
 </div>
 
+## Demo video
+
+Click the preview to watch the real, captioned demonstration.
+
+<p align="center">
+  <a href="docs/media/gifygrub-demo.mp4">
+    <img src="docs/media/gifygrub-demo.gif" alt="GIF to GRUB theme video preview" width="920">
+  </a>
+</p>
+
 ---
 
 ## What is gifygrub?
